@@ -46,4 +46,4 @@ jobs:
         with:
           context: ${{ steps.context.outputs.context }}
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/${{ matrix.service }}:latest
+          tags: ghcr.io/kuteriyar5/${{ matrix.service }}:latest
